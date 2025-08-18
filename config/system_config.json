@@ -1,0 +1,45 @@
+{
+  "database": {
+    "path": "database/cybersecurity.db",
+    "backup_interval": 3600,
+    "max_connections": 10
+  },
+  "ml_models": {
+    "path": "models",
+    "retrain_interval": 86400,
+    "confidence_threshold": 0.7,
+    "ensemble_voting": true
+  },
+  "network_monitoring": {
+    "interface": "eth0",
+    "packet_buffer_size": 10000,
+    "analysis_interval": 5,
+    "capture_filter": "tcp or udp"
+  },
+  "threat_detection": {
+    "auto_response": true,
+    "alert_threshold": 0.8,
+    "max_concurrent_threats": 100,
+    "detection_methods": ["ml_ensemble", "rule_based", "behavioral"]
+  },
+  "defense_actions": {
+    "enable_ip_blocking": true,
+    "enable_rate_limiting": true,
+    "enable_quarantine": true,
+    "max_blocked_ips": 1000
+  },
+  "alerting": {
+    "email_enabled": false,
+    "email_smtp_server": "smtp.gmail.com",
+    "email_recipients": ["admin@company.com"],
+    "slack_webhook": "",
+    "alert_cooldown": 300
+  },
+  "system": {
+    "log_level": "INFO",
+    "health_check_interval": 30,
+    "performance_monitoring": true,
+    "max_log_size": "100MB",
+    "log_retention_days": 30
+  }
+}
