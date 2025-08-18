@@ -1,4 +1,4 @@
-# Help with issue
+# ARES: Reinforcement-based Environmnet for Security.
 
 *Automatically synced with your [v0.app](https://v0.app) deployments*
 
